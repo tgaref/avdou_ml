@@ -1,0 +1,4 @@
+(library
+ (name avdou)
+ (public_name avdou)
+ (libraries core core_unix core_unix.sys_unix core_unix.time_unix yojson yaml mustache globlon bos fpath lwt lwt.unix async cohttp-async re re.pcre astring angstrom))
